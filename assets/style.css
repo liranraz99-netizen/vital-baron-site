@@ -254,3 +254,5 @@ input:focus,select:focus,textarea:focus{border-color:var(--green)}
 .page-hero .hero-actions{margin-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem}
 .trust{margin-top:.6rem}
 .home-form .form-card{max-width:760px;margin-inline:auto}
+
+.rz-logo{width:36px!important;height:36px!important;max-width:none!important;flex:none;display:inline-block;vertical-align:middle;margin-inline-end:8px;border-radius:9px}
